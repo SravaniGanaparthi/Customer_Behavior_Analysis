@@ -10,27 +10,49 @@ The project demonstrates an end-to-end data analytics workflow using Python, Pos
 The dataset contains 3,900 customer purchase records with information such as:
 
 Customer ID and Age
+
 Gender
+
 Item Purchased and Category
+
 Purchase Amount
+
 Location
+
 Size and Color
+
 Season
+
 Review Rating
+
 Subscription Status
+
 Shipping Type
+
 Discount Applied
+
 Previous Purchases
+
 Payment Method
+
 Purchase Frequency
+
 Tools & Technologies
+
 Python — Data loading, cleaning, transformation, and exploratory data analysis
+
 Pandas — Data manipulation and preprocessing
+
 Jupyter Notebook — Python analysis environment
+
 PostgreSQL — Database storage and SQL analysis
+
 pgAdmin 4 — PostgreSQL database management and query execution
+
 SQL — Business analysis and data querying
+
 Power BI — Interactive dashboard development and visualization
+
 
 **Project Steps**
 1. Data Loading & EDA
