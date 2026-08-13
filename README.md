@@ -6,7 +6,8 @@ Customer Shopping Behavior Analysis
 This project analyzes customer shopping behavior to identify purchasing patterns, customer preferences, revenue trends, and factors such as subscriptions, discounts, product categories, age groups, and shipping methods.
 
 The project demonstrates an end-to-end data analytics workflow using Python, PostgreSQL, SQL, and Power BI, starting with raw data and ending with an interactive business dashboard and insights.
-** Dataset **
+
+**** Dataset ****
 The dataset contains 3,900 customer purchase records with information such as:
 
 Customer ID and Age
