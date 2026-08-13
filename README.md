@@ -1,13 +1,11 @@
 # Customer_Behavior_Analysis
 Customer Shopping Behavior Analysis
-Overview
+**Overview**
 
 This project analyzes customer shopping behavior to identify purchasing patterns, customer preferences, revenue trends, and factors such as subscriptions, discounts, product categories, age groups, and shipping methods.
 
 The project demonstrates an end-to-end data analytics workflow using Python, PostgreSQL, SQL, and Power BI, starting with raw data and ending with an interactive business dashboard and insights.
-
-Dataset
-
+** Dataset **
 The dataset contains 3,900 customer purchase records with information such as:
 
 Customer ID and Age
@@ -32,8 +30,8 @@ PostgreSQL — Database storage and SQL analysis
 pgAdmin 4 — PostgreSQL database management and query execution
 SQL — Business analysis and data querying
 Power BI — Interactive dashboard development and visualization
-Project Steps
 
+**Project Steps**
 1. Data Loading & EDA
 Loaded the CSV dataset into Python using Pandas and explored the dataset using functions such as head(), info(), describe(), and null-value analysis.
 
@@ -57,9 +55,8 @@ Revenue analysis across age groups
 
 5. Power BI Visualization
 Connected Power BI directly to the PostgreSQL database and developed an interactive customer behavior dashboard.
-
-Dashboard
-
+**Dashboard**
+ 
 The Power BI dashboard provides an overview of customer purchasing behavior through:
 
 Total Customers
@@ -73,11 +70,11 @@ Interactive filters for Gender, Category, Subscription Status, and Shipping Type
 
 The dashboard allows users to dynamically filter the data and compare customer segments and purchasing patterns.
 
-Results
+**Results**
 
 The analysis provides a clearer understanding of customer behavior across product categories, age groups, subscription status, discounts, and shipping preferences.
 
-Key observations from the dashboard include:
+**Key observations from the dashboard include:**
 
 3,900 customer records were analyzed.
 Average purchase amount is approximately $59.76.
