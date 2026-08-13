@@ -1,5 +1,6 @@
 # Customer_Behavior_Analysis
 Customer Shopping Behavior Analysis
+
 **Overview**
 
 This project analyzes customer shopping behavior to identify purchasing patterns, customer preferences, revenue trends, and factors such as subscriptions, discounts, product categories, age groups, and shipping methods.
