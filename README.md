@@ -9,6 +9,7 @@ The project demonstrates an end-to-end data analytics workflow using Python, Pos
 
 
 **Dataset**
+
 The dataset contains 3,900 customer purchase records with information such as:
 
 Customer ID and Age
