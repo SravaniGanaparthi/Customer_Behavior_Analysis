@@ -9,6 +9,7 @@ The project demonstrates an end-to-end data analytics workflow using Python, Pos
 
 
 **** Dataset ****
+
 The dataset contains 3,900 customer purchase records with information such as:
 
 Customer ID and Age
@@ -57,6 +58,7 @@ Power BI — Interactive dashboard development and visualization
 
 
 **Project Steps**
+
 1. Data Loading & EDA
 Loaded the CSV dataset into Python using Pandas and explored the dataset using functions such as head(), info(), describe(), and null-value analysis.
 
